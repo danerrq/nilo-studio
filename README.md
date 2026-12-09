@@ -9,13 +9,13 @@
 **Una idea → un vídeo animado con tu voz → programado en TikTok, Instagram, YouTube y Facebook.**
 **Sin editar nada.**
 
-[![Obtén Nilo Studio](https://img.shields.io/badge/Obt%C3%A9n-Nilo_Studio-7C3AED?style=for-the-badge)](https://danerrq.github.io/)
+[![Beta gratis](https://img.shields.io/badge/Beta-gratis-7C3AED?style=for-the-badge)](https://niloestudio.com/)
 [![Estrellas](https://img.shields.io/github/stars/danerrq/nilo-studio?style=for-the-badge&color=F5B83D&label=%E2%98%85%20estrellas)](https://github.com/danerrq/nilo-studio/stargazers)
 
 ![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white)
 ![Claude](https://img.shields.io/badge/funciona_con-Claude_Code-D97757?style=flat-square)
 ![Español](https://img.shields.io/badge/idioma-espa%C3%B1ol-7C3AED?style=flat-square)
-![Estilos](https://img.shields.io/badge/estilos-180%2B-F5B83D?style=flat-square)
+![Estilos](https://img.shields.io/badge/estilos-38%2B-F5B83D?style=flat-square)
 ![Redes](https://img.shields.io/badge/publica_en-4_redes-0EA5E9?style=flat-square)
 
 <br>
@@ -51,7 +51,7 @@
 |---|---|
 | 💡 **Te propone temas** | De tu nicho, de lo que es tendencia y de lo que ya te funcionó. |
 | ✍️ **Escribe el guion** | Con ganchos que retienen, en tu tono. |
-| 🎙️ **Lo narra con tu voz** | Tu voz clonada, o una voz gratis. |
+| 🎙️ **Lo narra** | Con una grabación tuya, tu voz de VoiceStudio o ElevenLabs, o una voz gratis. |
 | 🎬 **Lo anima** | En el estilo que elijas, con tu logo, tus colores y subtítulos. |
 | 📅 **Lo programa** | En TikTok, Instagram, YouTube y Facebook, desde tu propio navegador. |
 | 📈 **Aprende** | Mira tus métricas y te propone más de lo que funciona. |
@@ -96,9 +96,9 @@ Lee las métricas de YouTube, TikTok, Instagram y Facebook y compara cada vídeo
 
 ---
 
-## 🎨 Más de 180 estilos de animación
+## 🎨 Más de 38 estilos de animación
 
-Pizarra, acuarela, papel recortado, 3D, pixel art, cómic, holograma, prensa antigua, low‑poly… Todos con **tu logo, tus colores y tus tipografías**. *(84 incluidos + 97 del pack opcional gratuito Lemo-Opuscar, de terceros con licencia no comercial, que instalas con un clic).* Cada estilo te dice cuánto tarda y cuánto gasta.
+Pizarra, acuarela, papel recortado, 3D, pixel art, cómic, holograma, prensa antigua, low‑poly… Todos con **tu logo, tus colores y tus tipografías**. Cada estilo te dice cuánto tarda y cuánto gasta.
 
 <img src="assets/galeria-oscuro.jpg" alt="Galería de estilos" width="100%">
 
@@ -120,7 +120,7 @@ Pizarra, acuarela, papel recortado, 3D, pixel art, cómic, holograma, prensa ant
 <td width="50%"><img src="assets/metricas-oscuro.jpg" alt="Métricas"></td>
 </tr>
 <tr>
-<td align="center"><b>Nilo, el gato</b>: logros, stickers y accesorios mientras creas.</td>
+<td align="center"><b>Nilo Cat</b>: logros, stickers y accesorios mientras creas.</td>
 <td align="center"><b>Métricas</b>: qué funcionó y qué hacer más.</td>
 </tr>
 </table>
@@ -131,7 +131,7 @@ Pizarra, acuarela, papel recortado, 3D, pixel art, cómic, holograma, prensa ant
 
 - **Publica, programa, mueve y borra en 4 redes sin APIs ni permisos raros**: usa tu propio navegador, como lo harías tú.
 - **Aprende de tus datos reales**: compara cada vídeo con lo normal de su red y te propone más de lo que funciona.
-- **Corre en tu Mac**: tus vídeos, tu voz y tus cuentas no salen de tu equipo.
+- **Corre en tu Mac**: tus vídeos y las sesiones de tus redes se quedan en tu equipo.
 - **Funciona con tu plan de Claude**: no pagas otra IA por cada vídeo.
 - **Todo en español**, pensado para creadores de Latinoamérica y España.
 - **Importa tu marca en un clic**: si ya trabajas con Claude o ChatGPT, pegas un bloque y la app se configura sola.
@@ -145,9 +145,9 @@ Pizarra, acuarela, papel recortado, 3D, pixel art, cómic, holograma, prensa ant
 
 <div align="center">
 
-Plan mensual o anual · licencia personal para **hasta 2 Mac tuyos** · actualizaciones incluidas · cancela cuando quieras.
+**Gratis durante la beta.** Más adelante tendrá planes de pago: te avisaremos con al menos 20 días y nunca se cobra nada sin que elijas y aceptes un plan.
 
-**[→ Obtén Nilo Studio en la web](https://danerrq.github.io/)**
+**[→ Apúntate a la beta gratis en niloestudio.com](https://niloestudio.com/)**
 
 </div>
 
@@ -155,18 +155,18 @@ Plan mensual o anual · licencia personal para **hasta 2 Mac tuyos** · actualiz
 
 ## 🧰 Qué necesitas
 
-- Un **Mac**.
-- Un plan de **Claude** (Pro o Max) con Claude Code. *No funciona con ChatGPT.*
+- Un **Mac con chip de Apple** (M1 o posterior), con **macOS 14** o posterior y 8 GB de memoria.
+- Un plan de **Claude** (Pro o Max). *ChatGPT, próximamente.*
 - Tus redes abiertas en el navegador. Inicias sesión tú: la app nunca ve tus contraseñas.
 
 ## 🚀 Instalación
 
-1. Elige tu plan Pro en [la web](https://danerrq.github.io/#precio). Tras el pago te llega al correo la descarga y tu clave de licencia. **La app solo se obtiene así: este repositorio no tiene descargas.**
-2. Descomprime **NiloStudio**, muévela a Documentos y ábrela en Claude Code.
-3. Escribe *«instala Nilo Studio»*. Claude lo prepara todo y deja la app **Nilo Studio** en Aplicaciones y en el Dock.
-4. Pega tu clave y sigue la encuesta de 5 minutos, o importa tu perfil desde tu chat.
+1. Apúntate en [niloestudio.com](https://niloestudio.com/). Cuando abra la beta, te llega al correo el enlace de descarga.
+2. Abre el instalador y arrastra **Nilo Studio** a Aplicaciones.
+3. Abre la app y entra con tu correo: te llega un código de 6 cifras. Sin claves ni contraseñas.
+4. Conecta tu cuenta de Claude (la app te guía) y sigue la encuesta de 5 minutos, o importa tu perfil desde tu chat.
 
-Las actualizaciones llegan solas dentro de la app mientras tu plan esté activo: te avisa y se instalan con un clic.
+Las actualizaciones llegan solas: la app te avisa y se instalan con un clic.
 
 ---
 
@@ -181,8 +181,8 @@ Depende del estilo: cada estilo indica su gasto y su tiempo. Funciona con tu pla
 <details><summary><b>¿Funciona en Windows?</b></summary>
 Por ahora solo en Mac. Windows está en la hoja de ruta.
 </details>
-<details><summary><b>¿En cuántos Mac la puedo usar?</b></summary>
-Tu licencia es para ti y la puedes activar en hasta 2 Mac tuyos (por ejemplo, el portátil y el de escritorio). Si cambias de Mac, en Configuración › Licencia pulsas «Pasar mi licencia a otro Mac» y la activas en el nuevo.
+<details><summary><b>¿Es gratis?</b></summary>
+Sí, durante la beta. Más adelante tendrá planes de pago: te avisaremos con al menos 20 días y nunca te cobraremos sin que elijas y aceptes un plan.
 </details>
 <details><summary><b>¿Puedo usarla desde el celular?</b></summary>
 Sí: escaneas un código en Configuración › Celular y la abres en el navegador del celular para revisar, aprobar y programar. Fuera de casa funciona con Tailscale (gratis).
@@ -198,21 +198,22 @@ Sí: escaneas un código en Configuración › Celular y la abres en el navegado
 - la publicación y programación en TikTok, Instagram, YouTube y Facebook sin APIs;
 - la importación de tu perfil desde tu chat, los kits de marca, el radar de tendencias, el calendario, las métricas y los informes;
 - el motor de animación «Default» y la producción por estilos;
-- Nilo, el gato, con sus logros y stickers.
+- Nilo Cat, el gato, con sus logros y stickers.
 
 **Nos apoyamos en proyectos de código abierto**, cada uno con su licencia. Nilo Studio los integra y orquesta:
 [animation-styles](https://github.com/deenukhan/animation-styles) · [take-one](https://github.com/talsiach/take-one) · [HyperFrames](https://github.com/heygen-com/hyperframes) · [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) · [pixelfx](https://github.com/patch-gg/pixelfx) · [earshot](https://github.com/Leonxlnx/earshot) · [motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills) · [storytelling-skills](https://github.com/yaxeen/storytelling-skills) · [viral-hooks](https://github.com/rediumvex/viral-hooks-skill) · [instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) · [unslop](https://github.com/heydamir/unslop) · [Playwright](https://github.com/microsoft/playwright) · [faster-whisper](https://github.com/SYSTRAN/faster-whisper) · [FFmpeg](https://ffmpeg.org) · [yt-dlp](https://github.com/yt-dlp/yt-dlp).
 ¡Gracias a sus autores! La lista completa, con licencias, viene en `THIRD_PARTY_NOTICES.md` dentro de la app.
 
-**Pack opcional, no incluido:** [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) (licencia no comercial). Lo instalas tú desde Estilos solo si quieres, bajo su licencia.
+**Pack opcional, no incluido:** [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) (licencia no comercial). Es gratuito, de terceros y no forma parte de lo que pagas en Nilo Studio. Lo instalas tú desde Estilos solo si quieres, bajo su licencia.
 
 Claude y Claude Code son de Anthropic. TikTok, Instagram, Facebook y YouTube son marcas de sus dueños. Nilo Studio no está afiliado a ninguno de ellos.
 
 ## 💬 Soporte, dudas y sugerencias
 
 - **¿Algo falla o tienes una idea?** [Abre una consulta aquí](https://github.com/danerrq/nilo-studio/issues/new/choose). También puedes hacerlo desde la app, en *Comunidad › Buzón de sugerencias*.
-- **Compras, facturas y reembolsos:** los gestiona [Gumroad](https://gumroad.com), nuestro vendedor oficial (Merchant of Record). Responde al correo de tu compra.
-- [Términos](https://danerrq.github.io/terminos.html) · [Privacidad](https://danerrq.github.io/privacidad.html)
+- **Escríbenos:** [hola@niloestudio.com](mailto:hola@niloestudio.com).
+- **Compras, facturas y reembolsos** (cuando abran los planes de pago): los gestiona Dodo Payments, nuestro vendedor oficial (Merchant of Record).
+- [Términos](https://niloestudio.com/terminos) · [Privacidad](https://niloestudio.com/privacidad) · [Reembolsos](https://niloestudio.com/reembolsos)
 
 ---
 
@@ -220,9 +221,9 @@ Claude y Claude Code son de Anthropic. TikTok, Instagram, Facebook y YouTube son
 
 ### ⭐ Si te gusta, dale una estrella: así más creadores lo encuentran.
 
-**[Instagram](https://www.instagram.com/daner_q/)** · **[Obtener Pro](https://gumroad.com/l/nilostudio-pro)** · **[Web](https://danerrq.github.io/)**
+**[Web](https://niloestudio.com/)** · **[Beta gratis](https://niloestudio.com/)** · **[Instagram](https://www.instagram.com/daner_q/)**
 
-<sub>Este repositorio publica las versiones y novedades de Nilo Studio. La app es software comercial: el código no es abierto y los paquetes de actualización solo funcionan con una licencia activa.</sub>
+<sub>Este repositorio cuenta las novedades de Nilo Studio. La app es software comercial: el código no es abierto.</sub>
 
 </div>
 
