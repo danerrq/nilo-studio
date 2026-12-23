@@ -8,9 +8,12 @@ body:
     validations: { required: true }
   - type: input
     id: version
-    attributes: { label: Versión de Nilo Studio, description: La ves en Configuración › Licencia y versión., placeholder: "1.0.0" }
+    attributes: { label: Versión de Nilo Studio, description: La ves en Configuración › Mi plan., placeholder: "1.2.6" }
+  - type: dropdown
+    id: sistema
+    attributes: { label: ¿Windows o Mac?, options: [Windows, Mac] }
   - type: dropdown
     id: donde
-    attributes: { label: ¿Dónde?, options: [Crear vídeo, Subir mi vídeo, Estilos, Calendario y programación, Redes, Licencia, Instalación, Otra cosa] }
+    attributes: { label: ¿Dónde?, options: [Crear vídeo, Subir mi vídeo, Estilos, Calendario y programación, Redes, Mi cuenta, Instalación, Otra cosa] }
   - type: markdown
-    attributes: { value: "No escribas aquí tu clave de licencia ni tu correo: este espacio es público." }
+    attributes: { value: "No escribas aquí tu correo ni tus contraseñas: este espacio es público." }
