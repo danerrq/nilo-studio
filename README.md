@@ -5,13 +5,14 @@
   <img src="assets/logo-claro.svg" alt="Nilo Studio" height="88">
 </picture>
 
-### Nilo Studio IA · Como CapCut, pero edita por ti. Vídeos con IA para TikTok, Reels y Shorts en tu Mac.
+### Nilo Studio IA · Como CapCut, pero edita por ti. Vídeos con IA para TikTok, Reels y Shorts, en Windows y en Mac.
 **Una idea → un vídeo animado con tu voz → programado en TikTok, Instagram, YouTube y Facebook.**
 **Sin editar nada.**
 
 [![Beta gratis](https://img.shields.io/badge/Beta-gratis-7C3AED?style=for-the-badge)](https://niloestudio.com/)
 [![Estrellas](https://img.shields.io/github/stars/danerrq/nilo-studio?style=for-the-badge&color=F5B83D&label=%E2%98%85%20estrellas)](https://github.com/danerrq/nilo-studio/stargazers)
 
+![Windows 11](https://img.shields.io/badge/Windows_11-0078D4?style=flat-square)
 ![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white)
 ![Claude](https://img.shields.io/badge/funciona_con-Claude_Code-D97757?style=flat-square)
 ![Español](https://img.shields.io/badge/idioma-espa%C3%B1ol-7C3AED?style=flat-square)
@@ -65,7 +66,7 @@
 Lo que más tiempo quita no es hacer el vídeo: es subirlo cuatro veces. Nilo Studio lo hace por ti **dentro de cada red**, con tu sesión y sin APIs:
 
 - **Publicar ahora** o **programar** en TikTok, YouTube, Instagram y Facebook, con su texto, sus hashtags y su portada.
-- Queda programado **dentro de la propia red**: sale a su hora aunque el Mac esté apagado.
+- Queda programado **dentro de la propia red**: sale a su hora aunque tu computador esté apagado.
 - **Mover a otra fecha o cancelar** en un clic: la app borra la programación dentro de cada red y la vuelve a crear.
 - **Eliminar de las redes** un vídeo ya publicado y reprogramarlo cuando quieras.
 - Todo se ve en **segundo plano** con su avance, y te avisa cuando se publica (también en el celular).
@@ -131,7 +132,7 @@ Pizarra, acuarela, papel recortado, 3D, pixel art, cómic, holograma, prensa ant
 
 - **Publica, programa, mueve y borra en 4 redes sin APIs ni permisos raros**: usa tu propio navegador, como lo harías tú.
 - **Aprende de tus datos reales**: compara cada vídeo con lo normal de su red y te propone más de lo que funciona.
-- **Corre en tu Mac**: tus vídeos y las sesiones de tus redes se quedan en tu equipo.
+- **Corre en tu computador**: tus vídeos y las sesiones de tus redes se quedan en tu equipo.
 - **Funciona con tu plan de Claude**: no pagas otra IA por cada vídeo.
 - **Todo en español**, pensado para creadores de Latinoamérica y España.
 - **Importa tu marca en un clic**: si ya trabajas con Claude o ChatGPT, pegas un bloque y la app se configura sola.
@@ -155,14 +156,14 @@ Pizarra, acuarela, papel recortado, 3D, pixel art, cómic, holograma, prensa ant
 
 ## 🧰 Qué necesitas
 
-- Un **Mac con chip de Apple** (M1 o posterior), con **macOS 14** o posterior y 8 GB de memoria.
+- Un PC con **Windows 11** de 64 bits, o un **Mac con chip de Apple** (M1 o posterior) y **macOS 14** o posterior. En los dos, 8 GB de memoria.
 - Un plan de **Claude** (Pro o Max). *ChatGPT, próximamente.*
 - Tus redes abiertas en el navegador. Inicias sesión tú: la app nunca ve tus contraseñas.
 
 ## 🚀 Instalación
 
-1. Apúntate en [niloestudio.com](https://niloestudio.com/). Cuando abra la beta, te llega al correo el enlace de descarga.
-2. Abre el instalador y arrastra **Nilo Studio** a Aplicaciones.
+1. Apúntate en [niloestudio.com](https://niloestudio.com/) y elige Windows o Mac. Cuando abra la beta para tu computador, te llega al correo el enlace de descarga.
+2. Abre el instalador. En Windows sigues tres pantallas; en Mac arrastras **Nilo Studio** a Aplicaciones.
 3. Abre la app y entra con tu correo: te llega un código de 6 cifras. Sin claves ni contraseñas.
 4. Conecta tu cuenta de Claude (la app te guía) y sigue la encuesta de 5 minutos, o importa tu perfil desde tu chat.
 
@@ -179,7 +180,7 @@ La app publica desde tu navegador, con tu sesión y solo lo que tú apruebas, co
 Depende del estilo: cada estilo indica su gasto y su tiempo. Funciona con tu plan de Claude (Pro o Max), según los límites de tu plan.
 </details>
 <details><summary><b>¿Funciona en Windows?</b></summary>
-Por ahora solo en Mac. Windows está en la hoja de ruta.
+Sí, para Windows 11 de 64 bits, y también hay versión para Mac. [Inscríbete](https://niloestudio.com/), elige tu computador y te avisamos por correo cuando puedas descargarla.
 </details>
 <details><summary><b>¿Es gratis?</b></summary>
 Sí, durante la beta. Más adelante tendrá planes de pago: te avisaremos con al menos 20 días y nunca te cobraremos sin que elijas y aceptes un plan.
