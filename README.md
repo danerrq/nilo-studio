@@ -13,7 +13,7 @@
 [![Estrellas](https://img.shields.io/github/stars/danerrq/nilo-studio?style=for-the-badge&color=F5B83D&label=%E2%98%85%20estrellas)](https://github.com/danerrq/nilo-studio/stargazers)
 
 ![Windows 11](https://img.shields.io/badge/Windows_11-0078D4?style=flat-square)
-![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white)
+![macOS](https://img.shields.io/badge/macOS_14%2B-000000?style=flat-square)
 ![Claude](https://img.shields.io/badge/funciona_con-Claude_Code-D97757?style=flat-square)
 ![Español](https://img.shields.io/badge/idioma-espa%C3%B1ol-7C3AED?style=flat-square)
 ![Estilos](https://img.shields.io/badge/estilos-38%2B-F5B83D?style=flat-square)
@@ -31,6 +31,7 @@
 
 | | |
 |---|---|
+| 💻 **Ya para Windows y para Mac** | La beta gratis se descarga en [niloestudio.com/descargar](https://niloestudio.com/descargar). |
 | ✂️ **Nilo Cut** | Tu editor automático: subes tus vídeos, fotos y audios (o una carpeta), cuentas qué quieres lograr y la app los ordena, quita silencios y les pone subtítulos y transiciones. |
 | 💬 **Subtítulos a tu gusto** | 10 estilos animados (palabra clave, karaoke, marcador, bilingüe…) con tus colores, tu letra, tamaño y posición. |
 | 🎥 **Vídeos y música reales** | Tomas de apoyo de Pexels, Wikimedia y NASA, y música libre de derechos, con su crédito. |
@@ -148,7 +149,7 @@ Pizarra, acuarela, papel recortado, 3D, pixel art, cómic, holograma, prensa ant
 
 **Gratis durante la beta.** Más adelante tendrá planes de pago: te avisaremos con al menos 20 días y nunca se cobra nada sin que elijas y aceptes un plan.
 
-**[→ Apúntate a la beta gratis en niloestudio.com](https://niloestudio.com/)**
+**[→ Descarga la beta gratis para Windows o para Mac](https://niloestudio.com/descargar)**
 
 </div>
 
@@ -157,14 +158,17 @@ Pizarra, acuarela, papel recortado, 3D, pixel art, cómic, holograma, prensa ant
 ## 🧰 Qué necesitas
 
 - Un PC con **Windows 11** de 64 bits, o un **Mac con chip de Apple** (M1 o posterior) y **macOS 14** o posterior. En los dos, 8 GB de memoria.
+- En Mac, **Google Chrome** si quieres publicar en tus redes desde la app.
 - Un plan de **Claude** (Pro o Max). *ChatGPT, próximamente.*
 - Tus redes abiertas en el navegador. Inicias sesión tú: la app nunca ve tus contraseñas.
 
 ## 🚀 Instalación
 
-1. Apúntate en [niloestudio.com](https://niloestudio.com/) y elige Windows o Mac. Cuando abra la beta para tu computador, te llega al correo el enlace de descarga.
-2. Abre el instalador. En Windows sigues tres pantallas; en Mac arrastras **Nilo Studio** a Aplicaciones.
-3. Abre la app y entra con tu correo: te llega un código de 6 cifras. Sin claves ni contraseñas.
+1. Entra en [niloestudio.com/descargar](https://niloestudio.com/descargar), elige Windows o Mac y escribe tu correo: te llega el enlace de descarga.
+2. Abre el archivo.
+   - **En Windows** sigues tres pantallas. Si sale un aviso azul, toca «Más información» y después «Ejecutar de todas formas»: la beta todavía no lleva la firma de Microsoft.
+   - **En Mac** arrastras **Nilo Studio** a Aplicaciones y la abres. macOS pregunta una vez si quieres abrir una app descargada de internet: toca «Abrir».
+3. La primera vez se prepara sola y puede tardar varios minutos. Después entras con tu correo y un código de 6 cifras. Sin claves ni contraseñas.
 4. Conecta tu cuenta de Claude (la app te guía) y sigue la encuesta de 5 minutos, o importa tu perfil desde tu chat.
 
 Las actualizaciones llegan solas: la app te avisa y se instalan con un clic.
@@ -180,7 +184,7 @@ La app publica desde tu navegador, con tu sesión y solo lo que tú apruebas, co
 Depende del estilo: cada estilo indica su gasto y su tiempo. Funciona con tu plan de Claude (Pro o Max), según los límites de tu plan.
 </details>
 <details><summary><b>¿Funciona en Windows?</b></summary>
-Sí, para Windows 11 de 64 bits, y también hay versión para Mac. [Inscríbete](https://niloestudio.com/), elige tu computador y te avisamos por correo cuando puedas descargarla.
+Sí, para Windows 11 de 64 bits, y también hay versión para Mac con chip de Apple (M1 o posterior). [Descárgala aquí](https://niloestudio.com/descargar).
 </details>
 <details><summary><b>¿Es gratis?</b></summary>
 Sí, durante la beta. Más adelante tendrá planes de pago: te avisaremos con al menos 20 días y nunca te cobraremos sin que elijas y aceptes un plan.
